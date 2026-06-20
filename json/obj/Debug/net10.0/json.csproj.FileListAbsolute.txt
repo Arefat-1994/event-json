@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\EDP\json\json\bin\Debug\net10.0\json.exe
+C:\Users\User\Desktop\EDP\json\json\bin\Debug\net10.0\json.deps.json
+C:\Users\User\Desktop\EDP\json\json\bin\Debug\net10.0\json.runtimeconfig.json
+C:\Users\User\Desktop\EDP\json\json\bin\Debug\net10.0\json.dll
+C:\Users\User\Desktop\EDP\json\json\bin\Debug\net10.0\json.pdb
+C:\Users\User\Desktop\EDP\json\json\obj\Debug\net10.0\json.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\EDP\json\json\obj\Debug\net10.0\json.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\EDP\json\json\obj\Debug\net10.0\json.AssemblyInfo.cs
+C:\Users\User\Desktop\EDP\json\json\obj\Debug\net10.0\json.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\EDP\json\json\obj\Debug\net10.0\json.dll
+C:\Users\User\Desktop\EDP\json\json\obj\Debug\net10.0\refint\json.dll
+C:\Users\User\Desktop\EDP\json\json\obj\Debug\net10.0\json.pdb
+C:\Users\User\Desktop\EDP\json\json\obj\Debug\net10.0\json.genruntimeconfig.cache
+C:\Users\User\Desktop\EDP\json\json\obj\Debug\net10.0\ref\json.dll
